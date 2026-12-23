@@ -1,12 +1,18 @@
 import React from "react";
 import { Image } from "@/components/ui/image";
 
-// Add your real job photos here.
-// Upload each photo to the app, copy its image URL, and paste it below.
-// The whole Our Work section stays hidden until at least one photo is added.
+// Job photos. `sideways: true` rotates a portrait-stored shot 90° counter-clockwise
+// so it displays upright inside the landscape frame. Section hides if empty.
 const photos = [
-  // "https://media.base44.com/images/public/.../photo-1.jpg",
-  // "https://media.base44.com/images/public/.../photo-2.jpg",
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/702b0f265dc10dba1eae41c874740bda_patio-01.jpg" },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/0253f8ac518e851db97e84a3fcfa306b_patio-02.jpg" },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/5e3e220019fbd804341b97c2982b429d_fountain-01.jpg" },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/cb0cdb7c7676fccc64a7d394a21e18e0_pool-night-01.jpg", sideways: true },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/5d2555510006c51f4b288d4be3668827_pool-night-02.jpg", sideways: true },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/63d0db74af1a8d4068103f7d5f1a2636_pool-night-03.jpg", sideways: true },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/335a54a4d169fef129263780a0888cff_pool-night-04.jpg", sideways: true },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/e8db879212af38dfbfbece1ce6bf2899_pool-night-05.jpg", sideways: true },
+  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/e24a3a256e860a8504f26ff9fab98c69_pool-night-06.jpg", sideways: true },
 ];
 
 export default function OurWork() {
@@ -23,17 +29,28 @@ export default function OurWork() {
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
-          {photos.map((src, i) => (
+          {photos.map((p, i) => (
             <div
-              key={src}
+              key={p.src}
               className="relative aspect-[4/3] overflow-hidden border border-white/10 bg-[#1a1d1a]"
             >
-              <Image
-                src={src}
-                alt={`Carolina Precision Landworks project photo ${i + 1}`}
-                className="w-full h-full object-cover"
-                fittingType="fill"
-              />
+              {p.sideways ? (
+                <div className="absolute left-1/2 top-1/2 h-[133.33%] w-[75%] -translate-x-1/2 -translate-y-1/2 -rotate-90">
+                  <Image
+                    src={p.src}
+                    alt={`Carolina Precision Landworks project photo ${i + 1}`}
+                    className="w-full h-full object-cover"
+                    fittingType="fill"
+                  />
+                </div>
+              ) : (
+                <Image
+                  src={p.src}
+                  alt={`Carolina Precision Landworks project photo ${i + 1}`}
+                  className="w-full h-full object-cover"
+                  fittingType="fill"
+                />
+              )}
             </div>
           ))}
         </div>

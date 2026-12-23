@@ -5,6 +5,7 @@ import Stats from "@/components/cpl/Stats";
 import Services from "@/components/cpl/Services";
 import OurWork from "@/components/cpl/OurWork";
 import Process from "@/components/cpl/Process";
+import Faq from "@/components/cpl/Faq";
 import QuoteForm from "@/components/cpl/QuoteForm";
 import PrivacyPolicy from "@/components/cpl/PrivacyPolicy";
 import Footer from "@/components/cpl/Footer";
@@ -19,6 +20,7 @@ export default function Home() {
         <Services />
         <OurWork />
         <Process />
+        <Faq />
         <QuoteForm />
         <PrivacyPolicy />
       </main>

@@ -32,8 +32,8 @@ export default function Hero() {
 
           <p className="mt-8 text-[#F2F2F2]/85 text-lg md:text-xl leading-relaxed max-w-2xl font-light">
             Locally owned. We build patios, walls, walkways and complete outdoor spaces.{" "}
-            <a href="tel:7043100755" className="text-[#D96C4B] hover:text-[#e08366] transition-colors">
-              Call or text 704-310-0755
+            <a href="sms:7043100755" className="text-[#D96C4B] hover:text-[#e08366] transition-colors">
+              Text 704-310-0755
             </a>{" "}
             for a free quote.
           </p>
@@ -44,12 +44,6 @@ export default function Hero() {
               className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors"
             >
               Request a Quote
-            </a>
-            <a
-              href="tel:7043100755"
-              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/25 text-[#F2F2F2] hover:border-[#D96C4B] hover:text-[#D96C4B] transition-colors"
-            >
-              Call 704-310-0755
             </a>
             <a
               href="sms:7043100755"

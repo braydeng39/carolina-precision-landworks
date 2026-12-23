@@ -1,5 +1,5 @@
 import React from "react";
-import { Check, Phone, ArrowLeft } from "lucide-react";
+import { Check, MessageSquare, ArrowLeft } from "lucide-react";
 
 export default function ThankYou() {
   return (
@@ -10,8 +10,8 @@ export default function ThankYou() {
           <a href="/" className="cpl-display text-sm font-bold text-[#F2F2F2] tracking-wider">
             CAROLINA PRECISION <span className="text-[#D96C4B]">LANDWORKS</span>
           </a>
-          <a href="tel:7043100755" className="text-[#A3A8A3] text-sm hover:text-[#F2F2F2] transition-colors">
-            704-310-0755
+          <a href="sms:7043100755" className="text-[#A3A8A3] text-sm hover:text-[#F2F2F2] transition-colors">
+            Text 704-310-0755
           </a>
         </div>
       </header>
@@ -27,13 +27,13 @@ export default function ThankYou() {
             Your request is in.
           </h1>
           <p className="text-[#A3A8A3] text-lg mb-10 max-w-md mx-auto">
-            Thanks for reaching out. We'll call or email you within one business day. Need it sooner?
+            Thanks for reaching out. We'll text or email you within one business day. Need it sooner?
           </p>
           <a
-            href="tel:7043100755"
+            href="sms:7043100755"
             className="cpl-display text-sm px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors inline-flex items-center gap-2"
           >
-            <Phone className="w-4 h-4" /> Call 704-310-0755
+            <MessageSquare className="w-4 h-4" /> Text 704-310-0755
           </a>
           <div className="mt-10">
             <a href="/" className="cpl-eyebrow text-[#A3A8A3] hover:text-[#F2F2F2] transition-colors inline-flex items-center gap-2">

@@ -1,5 +1,4 @@
 import React from "react";
-import { Image } from "@/components/ui/image";
 import {
   Mountain,
   Layers,
@@ -16,42 +15,36 @@ const services = [
     title: "Hardscaping",
     desc: "Retaining walls, patios, walkways, and stone features built to outlast the seasons. Built solid, level and made to last.",
     icon: Mountain,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/bacd76f74_generated_image.png",
   },
   {
     n: "02",
     title: "Landscaping",
     desc: "Softscape design and installation — grading meets green. Beds, sod, plantings, and finish work that complete the transformation.",
     icon: Flower2,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/c71e02ced_generated_image.png",
   },
   {
     n: "03",
     title: "Grading",
     desc: "Precision earthmoving and slope correction. We level, contour, and grade for foundations, driveways, and drainage — every inch measured to the tenth.",
     icon: Layers,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/eb7f77868_generated_image.png",
   },
   {
     n: "04",
     title: "Land Clearing",
     desc: "Trees, brush, stumps, and debris removed clean. From small lots to full acreage, we open your land for what comes next.",
     icon: Trees,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/8fe8d53d0_generated_6738f070.jpg",
   },
   {
     n: "05",
     title: "Drainage Solutions",
     desc: "French drains, swales, and hidden channel systems that move water where you want it — protecting your foundation and your investment.",
     icon: Droplets,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/0321fc6d3_generated_image.png",
   },
   {
     n: "06",
     title: "Site Prep & Excavation",
     desc: "Full-site preparation for builds and renovations. Excavation, trenching, footing digs, and rough grade — the foundation beneath everything.",
     icon: Tractor,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/6119fa699_generated_image.png",
   },
 ];
 
@@ -98,17 +91,6 @@ export default function Services() {
                   {s.title}
                 </h3>
                 <p className="text-[#A3A8A3] text-base leading-relaxed mb-8">{s.desc}</p>
-
-                {/* Reveal image on hover */}
-                <div className="relative h-44 overflow-hidden border border-white/10">
-                  <Image
-                    src={s.img}
-                    alt={s.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    fittingType="fill"
-                  />
-                  <div className="absolute inset-0 bg-[#111311]/30 group-hover:bg-[#111311]/10 transition-colors" />
-                </div>
 
                 <a
                   href="#quote"

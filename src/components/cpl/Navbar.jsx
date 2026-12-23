@@ -51,12 +51,6 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           <span className="cpl-display text-[10px] text-[#A3A8A3]">704-310-0755</span>
           <a
-            href="tel:7043100755"
-            className="cpl-display text-[10px] px-3 py-2 border border-[#D96C4B] text-[#D96C4B] hover:bg-[#D96C4B] hover:text-[#111311] transition-colors"
-          >
-            Call
-          </a>
-          <a
             href="sms:7043100755"
             className="cpl-display text-[10px] px-3 py-2 bg-[#D96C4B] text-[#111311] hover:bg-[#e08366] transition-colors"
           >
@@ -99,22 +93,13 @@ export default function Navbar() {
           >
             Socials
           </button>
-          <div className="grid grid-cols-2 gap-3 mt-2">
-            <a
-              href="tel:7043100755"
-              onClick={() => setOpen(false)}
-              className="cpl-display text-sm text-center px-4 py-4 min-h-[52px] inline-flex items-center justify-center border border-[#D96C4B] text-[#D96C4B]"
-            >
-              Call
-            </a>
-            <a
-              href="sms:7043100755"
-              onClick={() => setOpen(false)}
-              className="cpl-display text-sm text-center px-4 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311]"
-            >
-              Text
-            </a>
-          </div>
+          <a
+            href="sms:7043100755"
+            onClick={() => setOpen(false)}
+            className="cpl-display text-sm text-center px-4 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311] mt-2"
+          >
+            Text 704-310-0755
+          </a>
           <div className="cpl-display text-[10px] text-[#A3A8A3] text-center">704-310-0755</div>
         </div>
       )}

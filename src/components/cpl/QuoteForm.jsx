@@ -86,7 +86,7 @@ export default function QuoteForm() {
       toast.success("Quote request sent — we'll be in touch within one business day.");
     } catch (e) {
       console.error("[CPL QuoteForm] submit() error", e);
-      toast.error("Something went wrong. Please call 704-310-0755.");
+      toast.error("Something went wrong. Please text 704-310-0755.");
     } finally {
       setSubmitting(false);
     }
@@ -106,13 +106,13 @@ export default function QuoteForm() {
             </h3>
             <p className="text-[#A3A8A3] text-lg mb-8">
               Thanks, {form.name.split(" ")[0]}. We've got your {form.service_type.toLowerCase()} request.
-              Expect a call or email within one business day. Need it sooner?
+              Expect a reply within one business day. Need it sooner?
             </p>
             <a
-              href="tel:7043100755"
+              href="sms:7043100755"
               className="cpl-display text-sm px-7 py-4 min-h-[52px] bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors inline-flex items-center justify-center"
             >
-              Call 704-310-0755
+              Text 704-310-0755
             </a>
           </div>
         </div>

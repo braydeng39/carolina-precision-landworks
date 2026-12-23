@@ -6,7 +6,13 @@ import { Image } from "@/components/ui/image";
 const photos = [
   { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/702b0f265dc10dba1eae41c874740bda_patio-01.jpg" },
   { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/0253f8ac518e851db97e84a3fcfa306b_patio-02.jpg" },
-  { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/5e3e220019fbd804341b97c2982b429d_fountain-01.jpg" },
+  // Fountain photo: blur patch over the house number plaque, in % of the displayed frame
+  // (the portrait photo is cropped top/bottom in the 4:3 frame, so 46% of the original height
+  // maps to ~43% down the frame; width is uncropped).
+  {
+    src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/5e3e220019fbd804341b97c2982b429d_fountain-01.jpg",
+    blur: { left: 51, top: 39.6, width: 8, height: 7 },
+  },
   { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/cb0cdb7c7676fccc64a7d394a21e18e0_pool-night-01.jpg", sideways: true },
   { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/5d2555510006c51f4b288d4be3668827_pool-night-02.jpg", sideways: true },
   { src: "https://base44.app/api/apps/6aa726b164e18a9854734912/files/mp/public/6aa726b164e18a9854734912/63d0db74af1a8d4068103f7d5f1a2636_pool-night-03.jpg", sideways: true },
@@ -49,6 +55,20 @@ export default function OurWork() {
                   alt={`Carolina Precision Landworks project photo ${i + 1}`}
                   className="w-full h-full object-cover"
                   fittingType="fill"
+                />
+              )}
+              {p.blur && (
+                <div
+                  aria-hidden="true"
+                  className="absolute pointer-events-none"
+                  style={{
+                    left: `${p.blur.left}%`,
+                    top: `${p.blur.top}%`,
+                    width: `${p.blur.width}%`,
+                    height: `${p.blur.height}%`,
+                    backdropFilter: "blur(12px)",
+                    WebkitBackdropFilter: "blur(12px)",
+                  }}
                 />
               )}
             </div>

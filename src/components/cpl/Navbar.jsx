@@ -103,14 +103,14 @@ export default function Navbar() {
             <a
               href="tel:7043100755"
               onClick={() => setOpen(false)}
-              className="cpl-display text-xs text-center px-4 py-3 border border-[#D96C4B] text-[#D96C4B]"
+              className="cpl-display text-sm text-center px-4 py-4 min-h-[52px] inline-flex items-center justify-center border border-[#D96C4B] text-[#D96C4B]"
             >
               Call
             </a>
             <a
               href="sms:7043100755"
               onClick={() => setOpen(false)}
-              className="cpl-display text-xs text-center px-4 py-3 bg-[#D96C4B] text-[#111311]"
+              className="cpl-display text-sm text-center px-4 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311]"
             >
               Text
             </a>

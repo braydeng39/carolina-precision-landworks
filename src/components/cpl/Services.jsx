@@ -13,17 +13,17 @@ import {
 const services = [
   {
     n: "01",
+    title: "Hardscaping",
+    desc: "Retaining walls, patios, walkways, and stone features built to outlast the seasons. Built solid, level and made to last.",
+    icon: Mountain,
+    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/bacd76f74_generated_image.png",
+  },
+  {
+    n: "02",
     title: "Landscaping",
     desc: "Softscape design and installation — grading meets green. Beds, sod, plantings, and finish work that complete the transformation.",
     icon: Flower2,
     img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/c71e02ced_generated_image.png",
-  },
-  {
-    n: "02",
-    title: "Hardscaping",
-    desc: "Retaining walls, patios, walkways, and stone features built to outlast the seasons. Mortar joints laid with microscopic precision.",
-    icon: Mountain,
-    img: "https://media.base44.com/images/public/6aa726b164e18a9854734912/bacd76f74_generated_image.png",
   },
   {
     n: "03",
@@ -67,11 +67,16 @@ export default function Services() {
             </h2>
           </div>
           <div className="col-span-12 md:col-span-5 md:col-start-8 flex items-end">
-            <p className="text-[#A3A8A3] text-lg leading-relaxed">
-              From big commercial jobs to small residential jobs, we do it all —
-              one crew, one standard, start to finish. Message us today for your
-              free quote.
-            </p>
+            <div>
+              <p className="text-[#A3A8A3] text-lg leading-relaxed">
+                From big commercial jobs to small residential jobs, we do it all —
+                one crew, one standard, start to finish. Message us today for your
+                free quote.
+              </p>
+              <p className="mt-5 text-[#F2F2F2] text-sm md:text-base leading-relaxed border-l-2 border-[#D96C4B] pl-4">
+                Serving Concord, Charlotte, and Mecklenburg, Cabarrus, Union and Gaston counties.
+              </p>
+            </div>
           </div>
         </div>
 
@@ -107,7 +112,7 @@ export default function Services() {
 
                 <a
                   href="#quote"
-                  className="mt-6 inline-flex items-center gap-2 cpl-display text-xs text-[#F2F2F2] hover:text-[#D96C4B] transition-colors"
+                  className="mt-6 inline-flex items-center gap-2 cpl-display text-xs text-[#F2F2F2] hover:text-[#D96C4B] transition-colors py-3 min-h-[44px]"
                 >
                   Request this service
                   <ArrowUpRight className="w-3.5 h-3.5" />

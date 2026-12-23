@@ -21,31 +21,41 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 min-h-screen flex flex-col justify-center max-w-[1400px] mx-auto px-6 md:px-10 pt-20">
-        <div className="max-w-4xl">
+        <div className="max-w-5xl">
           <div className="cpl-eyebrow mb-6 text-[#D96C4B]">
-            Landscaping · Hardscaping · Grading · Land Clearing · Drainage · Site Prep & Excavation
+            Hardscaping · Landscaping · Grading · Land Clearing · Drainage · Site Prep & Excavation
           </div>
-          <h1 className="cpl-display text-[#F2F2F2] text-[10.5vw] md:text-[7rem] leading-[0.9] font-bold tracking-tight">
-            Carolina Precision
-            <span className="block text-[#D96C4B]">Landworks</span>
+          <h1 className="cpl-display text-[#F2F2F2] text-[10.5vw] md:text-[5rem] leading-[0.95] font-bold tracking-tight">
+            Patios, Retaining Walls &amp;
+            <span className="block text-[#D96C4B]">Landscaping in Concord and Charlotte.</span>
           </h1>
 
           <p className="mt-8 text-[#F2F2F2]/85 text-lg md:text-xl leading-relaxed max-w-2xl font-light">
-            Any project — big or small, commercial or residential — we can do it all!
+            Locally owned. We build patios, walls, walkways and complete outdoor spaces.{" "}
+            <a href="tel:7043100755" className="text-[#D96C4B] hover:text-[#e08366] transition-colors">
+              Call or text 704-310-0755
+            </a>{" "}
+            for a free quote.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-4">
             <a
               href="#quote"
-              className="cpl-display text-xs px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors"
             >
               Request a Quote
             </a>
             <a
-              href="#services"
-              className="cpl-display text-xs px-7 py-4 border border-white/25 text-[#F2F2F2] hover:border-[#D96C4B] hover:text-[#D96C4B] transition-colors"
+              href="tel:7043100755"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/25 text-[#F2F2F2] hover:border-[#D96C4B] hover:text-[#D96C4B] transition-colors"
             >
-              Explore Capabilities
+              Call 704-310-0755
+            </a>
+            <a
+              href="sms:7043100755"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/25 text-[#F2F2F2] hover:border-[#D96C4B] hover:text-[#D96C4B] transition-colors"
+            >
+              Text Us
             </a>
           </div>
         </div>

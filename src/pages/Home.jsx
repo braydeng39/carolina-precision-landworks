@@ -3,6 +3,7 @@ import Navbar from "@/components/cpl/Navbar";
 import Hero from "@/components/cpl/Hero";
 import Stats from "@/components/cpl/Stats";
 import Services from "@/components/cpl/Services";
+import OurWork from "@/components/cpl/OurWork";
 import Process from "@/components/cpl/Process";
 import QuoteForm from "@/components/cpl/QuoteForm";
 import PrivacyPolicy from "@/components/cpl/PrivacyPolicy";
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <Stats />
         <Services />
+        <OurWork />
         <Process />
         <QuoteForm />
         <PrivacyPolicy />

@@ -11,7 +11,7 @@ import { useNavigate } from "react-router-dom";
 const GOOGLE_ADS_CONVERSION_ID = "AW-18343394449";
 const GOOGLE_ADS_CONVERSION_LABEL = ""; // ← Paste your conversion label here
 
-const services = ["Landscaping", "Hardscaping", "Grading", "Land Clearing", "Drainage Solutions", "Site Prep & Excavation"];
+const services = ["Hardscaping", "Landscaping", "Grading", "Land Clearing", "Drainage Solutions", "Site Prep & Excavation"];
 const scopes = [
   { label: "Small — Residential", desc: "A yard, a patio, a wall" },
   { label: "Medium — Large Yard", desc: "Full property softscape + hardscape" },
@@ -110,7 +110,7 @@ export default function QuoteForm() {
             </p>
             <a
               href="tel:7043100755"
-              className="cpl-display text-sm px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors inline-block"
+              className="cpl-display text-sm px-7 py-4 min-h-[52px] bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors inline-flex items-center justify-center"
             >
               Call 704-310-0755
             </a>
@@ -186,7 +186,7 @@ export default function QuoteForm() {
                     <button
                       disabled={!canNext1}
                       onClick={() => setStep(2)}
-                      className="cpl-display text-xs px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center gap-2"
+                      className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center justify-center gap-2"
                     >
                       Continue <ChevronRight className="w-4 h-4" />
                     </button>
@@ -223,14 +223,14 @@ export default function QuoteForm() {
                   <div className="mt-10 flex justify-between">
                     <button
                       onClick={() => setStep(1)}
-                      className="cpl-display text-xs px-6 py-4 border border-white/20 text-[#F2F2F2] hover:border-white/50 transition-colors"
+                      className="cpl-display text-sm sm:text-xs px-6 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/20 text-[#F2F2F2] hover:border-white/50 transition-colors"
                     >
                       Back
                     </button>
                     <button
                       disabled={!canNext2}
                       onClick={() => setStep(3)}
-                      className="cpl-display text-xs px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center gap-2"
+                      className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center justify-center gap-2"
                     >
                       Continue <ChevronRight className="w-4 h-4" />
                     </button>
@@ -289,14 +289,14 @@ export default function QuoteForm() {
                   <div className="mt-10 flex justify-between items-center">
                     <button
                       onClick={() => setStep(2)}
-                      className="cpl-display text-xs px-6 py-4 border border-white/20 text-[#F2F2F2] hover:border-white/50 transition-colors"
+                      className="cpl-display text-sm sm:text-xs px-6 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/20 text-[#F2F2F2] hover:border-white/50 transition-colors"
                     >
                       Back
                     </button>
                     <button
                       disabled={!canSubmit || submitting}
                       onClick={submit}
-                      className="cpl-display text-xs px-8 py-4 bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center gap-2"
+                      className="cpl-display text-sm sm:text-xs px-8 py-4 min-h-[52px] bg-[#D96C4B] text-[#111311] font-semibold disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#e08366] transition-colors inline-flex items-center justify-center gap-2"
                     >
                       {submitting ? (
                         <>

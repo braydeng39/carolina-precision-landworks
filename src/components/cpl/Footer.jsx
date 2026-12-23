@@ -17,21 +17,31 @@ export default function Footer() {
           >
             704-310-0755
           </div>
-          <div className="flex justify-center gap-4 mt-8">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
             <a
               href="tel:7043100755"
-              className="cpl-display text-xs px-7 py-4 bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center bg-[#D96C4B] text-[#111311] font-semibold hover:bg-[#e08366] transition-colors"
             >
               Call
             </a>
             <a
               href="sms:7043100755"
-              className="cpl-display text-xs px-7 py-4 border border-[#D96C4B] text-[#D96C4B] hover:bg-[#D96C4B] hover:text-[#111311] transition-colors"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center border border-[#D96C4B] text-[#D96C4B] hover:bg-[#D96C4B] hover:text-[#111311] transition-colors"
             >
               Text
             </a>
+            <a
+              href="#quote"
+              className="cpl-display text-sm sm:text-xs px-7 py-4 min-h-[52px] inline-flex items-center justify-center border border-white/25 text-[#F2F2F2] hover:border-[#D96C4B] hover:text-[#D96C4B] transition-colors"
+            >
+              Get a Quote
+            </a>
           </div>
         </div>
+
+        <p className="text-center text-[#A3A8A3] text-sm leading-relaxed -mt-6 mb-16">
+          Serving Concord, Charlotte, and Mecklenburg, Cabarrus, Union and Gaston counties.
+        </p>
 
 
         {/* Socials */}
